@@ -1,1 +1,7 @@
-{}
+{
+    "name": "cior/chatbot",
+    "description": "Asistente Virtual CIOR",
+    "require": {
+        "php": ">=8.0"
+    }
+}
